@@ -1,164 +1,105 @@
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/26466516/141659551-d7ba5630-7200-46fe-863b-87818dae970a.png" alt="Next.js TypeScript Starter">
-</p>
+# TropicalShadow Portfolio (Tesseract)
 
-<br />
+A modern single-page portfolio site for **TropicalShadow** — showcasing services (Websites, Crypto Bots, Discord Bots, Minecraft Network, BridgeSplash), selected work, and contact.
 
-<div align="center"><strong>Non-opinionated TypeScript starter for Next.js</strong></div>
-<div align="center">Highly scalable foundation with the best DX. All the tools you need to build your Next project.</div>
-
-<br />
-
-<div align="center">
-  <img src="https://img.shields.io/static/v1?label=PRs&message=welcome&style=flat-square&color=5e17eb&labelColor=000000" alt="PRs welcome!" />
-
-  <img alt="License" src="https://img.shields.io/github/license/jpedroschmitz/typescript-nextjs-starter?style=flat-square&color=5e17eb&labelColor=000000">
-
-  <a href="https://x.com/intent/follow?screen_name=jpedroschmitz">
-    <img src="https://img.shields.io/twitter/follow/jpedroschmitz?style=flat-square&color=5e17eb&labelColor=000000" alt="Follow @jpedroschmitz" />
-  </a>
-</div>
-
-<div align="center">
-  <sub>Created by <a href="https://x.com/jpedroschmitz">João Pedro</a> with the help of many <a href="https://github.com/jpedroschmitz/typescript-nextjs-starter/graphs/contributors">wonderful contributors</a>.</sub>
-</div>
-
-<br />
+Built with Next.js 16 (App Router), React 19, TypeScript, and Tailwind CSS v4. Includes dark/light theme toggle and responsive layout.
 
 ## Features
 
-- ⚡️ Next.js 16 (App Router)
-- ⚛️ React 19
-- ⛑ TypeScript
-- 📏 Oxlint — To find and fix problems in your code
-- 💖 Oxfmt — High-performance formatter for consistent style
-- 🐶 Husky — For running scripts before committing
-- 🚓 Commitlint — To make sure your commit messages follow the convention
-- 🖌 Renovate — To keep your dependencies up to date
-- 🚫 lint-staged — Run Oxlint and Oxfmt against staged Git files
-- 👷 PR Workflow — Run Type Check & Linters on Pull Requests
-- ⚙️ EditorConfig - Consistent coding styles across editors and IDEs
-- 🗂 Path Mapping — Import components or images using the `@` prefix
-- 🔐 CSP — Content Security Policy for enhanced security (default minimal policy)
-- 🧳 T3 Env — Type-safe environment variables
-- 🪧 Redirects — Easily add redirects to your application
+- **Next.js 16** — App Router, React Server Components
+- **React 19** — Latest React with React Compiler
+- **TypeScript** — Type-safe codebase
+- **Tailwind CSS v4** — Utility-first styling with PostCSS
+- **Dark / light theme** — Toggle with persistence (localStorage) and system preference fallback
+- **Single-page layout** — Header, Hero, Services, Portfolio, About, Contact, Footer
+- **Path mapping** — `@/` alias for `src/`
+- **Oxlint & Oxfmt** — Linting and formatting
+- **Husky & Commitlint** — Git hooks and conventional commits
+- **T3 Env** — Type-safe environment variables
 
 ## Quick Start
 
-The best way to start with this template is using [Create Next App](https://nextjs.org/docs/api-reference/create-next-app).
+### Prerequisites
 
-```
-# pnpm
-pnpm create next-app -e https://github.com/jpedroschmitz/typescript-nextjs-starter
-# yarn
-yarn create next-app -e https://github.com/jpedroschmitz/typescript-nextjs-starter
-# npm
-npx create-next-app -e https://github.com/jpedroschmitz/typescript-nextjs-starter
-```
+- Node.js 18+ (or use [Bun](https://bun.sh))
+- npm, pnpm, or bun
 
 ### Development
 
-To start the project locally, run:
+```bash
+# Install dependencies (use npm, pnpm, or bun)
+bun install
+# or: npm install  /  pnpm install
+
+# Start dev server
+bun run dev
+# or: npm run dev  /  pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Build & Run
 
 ```bash
-pnpm dev
+bun run build    # Production build
+bun run start    # Run production server
 ```
 
-Open `http://localhost:3000` with your browser to see the result.
+## Project Structure
 
-## Testimonials
-
-> [**“This starter is by far the best TypeScript starter for Next.js. Feature packed but un-opinionated at the same time!”**](https://github.com/jpedroschmitz/typescript-nextjs-starter/issues/87#issue-789642190)<br>
-> — Arafat Zahan
-
-> [**“I can really recommend the Next.js Typescript Starter repo as a solid foundation for your future Next.js projects.”**](https://corfitz.medium.com/create-a-custom-create-next-project-command-2a6b35a1c8e6)<br>
-> — Corfitz
-
-> [**“Brilliant work!”**](https://github.com/jpedroschmitz/typescript-nextjs-starter/issues/87#issuecomment-769314539)<br>
-> — Soham Dasgupta
-
-## Showcase
-
-List of websites that started off with Next.js TypeScript Starter:
-
-- [FreeInvoice.dev](https://freeinvoice.dev)
-- [Notion Avatar Maker](https://github.com/Mayandev/notion-avatar)
-- [IKEA Low Price](https://github.com/Mayandev/ikea-low-price)
-- [hygraph.com](https://hygraph.com)
-- [rocketseat.com.br](https://www.rocketseat.com.br)
-- [vagaschapeco.com](https://vagaschapeco.com)
-- [unfork.vercel.app](https://unfork.vercel.app)
-- [Add yours](https://github.com/jpedroschmitz/typescript-nextjs-starter/edit/main/README.md)
-
-## Documentation
-
-### Requirements
-
-- Node.js >= 24
-- pnpm 10
-
-### Directory Structure
-
-- [`.github`](.github) — GitHub configuration including the CI workflow.<br>
-- [`.husky`](.husky) — Husky configuration and hooks.<br>
-- [`public`](./public) — Static assets such as robots.txt, images, and favicon.<br>
-- [`src`](./src) — Application source code, including pages, components, styles.
-
-### Scripts
-
-- `pnpm dev` — Starts the application in development mode at `http://localhost:3000`.
-- `pnpm build` — Creates an optimized production build of your application.
-- `pnpm build:analyze` — Analyze the production build to see the bundle size.
-- `pnpm start` — Starts the application in production mode.
-- `pnpm type-check` — Validate code using TypeScript compiler.
-- `pnpm lint` — Runs Oxlint for all files in the `src` directory.
-- `pnpm lint:fix` — Runs Oxlint fix for all files in the `src` directory.
-- `pnpm format` — Runs Oxfmt for all files in the `src` directory.
-- `pnpm format:check` — Check Oxfmt list of files that need to be formatted.
-- `pnpm format:ci` — Oxfmt check for CI.
-
-### Path Mapping
-
-TypeScript are pre-configured with custom path mappings. To import components or files, use the `@` prefix.
-
-```tsx
-import { Button } from '@/components/Button';
-// To import images or other files from the public folder
-import avatar from '@/public/avatar.png';
+```
+src/
+├── app/                 # Next.js App Router
+│   ├── globals.css      # Tailwind + theme CSS
+│   ├── layout.tsx       # Root layout, metadata, ThemeProvider
+│   └── page.tsx        # Home page (composes sections)
+├── components/          # Section and UI components
+│   ├── Header.tsx      # Sticky nav + theme toggle
+│   ├── Hero.tsx
+│   ├── Services.tsx
+│   ├── Portfolio.tsx   # Selected work cards
+│   ├── About.tsx
+│   ├── Contact.tsx
+│   ├── Footer.tsx
+│   └── ThemeToggle.tsx # Dark/light switch
+└── lib/
+    ├── theme.tsx       # Theme context & provider
+    └── env/            # T3 Env (client/server)
+public/
+├── tropicalshadow.webp # About section photo
+└── ...
 ```
 
-### Switch to Yarn/npm
+## Scripts
 
-This starter uses pnpm by default, but this choice is yours. If you'd like to switch to Yarn/npm, delete the `pnpm-lock.yaml` file, install the dependencies with Yarn/npm, change the CI workflow, and Husky Git hooks to use Yarn/npm commands.
+| Script           | Description                          |
+|------------------|--------------------------------------|
+| `dev`            | Start dev server (Turbopack)         |
+| `build`          | Production build                     |
+| `start`          | Run production server                |
+| `type-check`     | TypeScript type check                |
+| `lint`           | Run Oxlint                           |
+| `lint:fix`       | Oxlint with auto-fix                 |
+| `format`         | Run Oxfmt (format)                   |
+| `format:check`   | Check formatting                     |
+| `build:analyze`  | Build and analyze bundle             |
 
-> **Note:** If you use Yarn, make sure to follow these steps from the [Husky documentation](https://typicode.github.io/husky/troubleshoot.html#yarn-on-windows) so that Git hooks do not fail with Yarn on Windows.
+## Theming
 
-### Environment Variables
+Theme is stored in `localStorage` under the key `theme` (`"light"` or `"dark"`). If unset, the site follows `prefers-color-scheme`. The toggle lives in the header; the initial theme is applied via an inline script before React hydrates to avoid a flash.
 
-We use [T3 Env](https://env.t3.gg/) to manage environment variables. Create a `.env.local` file in the root of the project and add your environment variables there.
+## Customization
 
-When adding additional environment variables, the schema in `./src/lib/env/client.ts` or `./src/lib/env/server.ts` should be updated accordingly.
+- **Content** — Edit copy in `src/components/` (Hero, Services, Portfolio, About, Contact).
+- **Portfolio images** — Update `image` URLs in `src/components/Portfolio.tsx`, or add images under `public/portfolio/` and reference them as `/portfolio/your-image.webp`.
+- **About photo** — Replace `public/tropicalshadow.webp` or point the About component to another path.
+- **Contact email** — Change the mailto link in `src/components/Contact.tsx`.
+- **Remote images** — Add allowed hosts in `next.config.ts` under `images.remotePatterns` if you use external image URLs.
 
-### Redirects
+## Environment Variables
 
-To add redirects, update the `redirects` array in `./redirects.ts`. It's typed, so you'll get autocompletion for the properties.
-
-### CSP (Content Security Policy)
-
-The Content Security Policy (CSP) is a security layer that helps to detect and mitigate certain types of attacks, including Cross-Site Scripting (XSS) and data injection attacks. The CSP is implemented in the `next.config.ts` file.
-
-It contains a default and minimal policy that you can customize to fit your application needs. It's a foundation to build upon.
-
-### Husky
-
-Husky is a tool that helps us run scrips before Git events. We have 3 hooks:
-
-- `pre-commit` — (Disabled by default) Runs lint-staged to lint and format the files.
-- `commit-msg` — Runs commitlint to check if the commit message follows the conventional commit message format.
-- `post-merge` — Runs pnpm install to update the dependencies if there was a change in the `pnpm-lock.yaml` file.
-
-> Important note: Husky is disabled by default in the pre-commit hook. This is intention because most developers don't want to run lint-staged on every commit. If you want to enable it, run `echo 'HUSKY_ENABLED=true' > .husky/_/pre-commit.options`.
+Optional. Use [T3 Env](https://env.t3.gg/) — add `.env.local` and extend the schema in `src/lib/env/client.ts` or `src/lib/env/server.ts` if needed.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for more information.
+MIT — see [LICENSE.md](LICENSE.md).
